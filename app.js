@@ -162,26 +162,36 @@ async function showVisitorCount() {
   if (!endpoint) return;
 
   const storageKey = 'yuyang-portfolio-visitor-id';
-  let request = {};
+  let visitor = 'pageview';
   try {
     const visitorId = localStorage.getItem(storageKey) || crypto.randomUUID();
     localStorage.setItem(storageKey, visitorId);
-    request = { method: 'POST', body: visitorId };
+    visitor = visitorId;
   } catch {
-    // Visitors with browser storage disabled can still read the total.
+    // Count the opening even when browser storage is disabled.
   }
 
-  const response = await fetch(endpoint, {
-    ...request,
+  const options = {
     credentials: 'omit',
     cache: 'no-store',
     signal: AbortSignal.timeout(10000),
-  });
+  };
+  const response = await fetch(endpoint, { ...options, method: 'POST', body: visitor });
   if (!response.ok) return;
-  const { count } = await response.json();
+  let { count, pageviews, error } = await response.json();
+  if (visitor === 'pageview' && error === 'invalid_visitor') {
+    const totals = await fetch(endpoint, options);
+    if (!totals.ok) return;
+    ({ count, pageviews } = await totals.json());
+  }
   if (!Number.isSafeInteger(count) || count < 0) return;
-  document.querySelector('#visitor-total').textContent = new Intl.NumberFormat('zh-TW').format(count);
+  const format = new Intl.NumberFormat('zh-TW');
+  document.querySelector('#visitor-total').textContent = format.format(count);
   counter.hidden = false;
+  if (Number.isSafeInteger(pageviews) && pageviews >= 0) {
+    document.querySelector('#pageview-total').textContent = format.format(pageviews);
+    document.querySelector('#pageview-counter').hidden = false;
+  }
 }
 
 showVisitorCount().catch(() => {
