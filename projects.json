@@ -1,5 +1,14 @@
 [
   {
+    "id": 28,
+    "category": "games",
+    "title": "湖面之下",
+    "description": "選一顆石頭，按住湖面划動後放手，看石頭落水、漣漪散開。",
+    "url": "https://ourfo.github.io/lake-ripples/",
+    "tag": "休閒互動",
+    "image": "assets/28.jpg"
+  },
+  {
     "id": 27,
     "category": "games",
     "title": "香腸的香腸｜夜市十八啦",
