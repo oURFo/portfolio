@@ -1,5 +1,14 @@
 [
   {
+    "id": 27,
+    "category": "games",
+    "title": "香腸的香腸｜夜市十八啦",
+    "description": "在夜市忘了帶烤爐，找隔壁香腸攤的阿伯玩十八啦，贏取香腸。",
+    "url": "https://ourfo.github.io/sausage-night-market/",
+    "tag": "休閒遊戲",
+    "image": "assets/27.jpg"
+  },
+  {
     "id": 26,
     "category": "games",
     "title": "散步企鵝 · Strolling Penguin",
