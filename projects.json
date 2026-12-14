@@ -1,5 +1,14 @@
 [
   {
+    "id": 30,
+    "category": "games",
+    "title": "數綿羊",
+    "description": "看著羊群慢慢跳過圍欄，想數的時候就輕按一下，照自己的步調數綿羊。",
+    "url": "https://ourfo.github.io/counting-sheep/?v=0.9",
+    "tag": "休閒互動",
+    "image": "assets/30.jpg"
+  },
+  {
     "id": 29,
     "category": "games",
     "title": "錦鯉池",
