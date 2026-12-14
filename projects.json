@@ -207,6 +207,15 @@
     "image": "assets/11.jpg"
   },
   {
+    "id": 31,
+    "category": "emt",
+    "title": "救護之路",
+    "description": "在虛構的東灣市從見習與考照開始，展開自己的民間救護職涯。",
+    "url": "https://ourfo.github.io/rescue-road/",
+    "tag": "職涯模擬",
+    "image": "assets/31.webp"
+  },
+  {
     "id": 7,
     "category": "emt",
     "title": "EMT：黃金救援",
