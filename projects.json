@@ -1,5 +1,14 @@
 [
   {
+    "id": 32,
+    "category": "games",
+    "title": "上班一番賞",
+    "description": "挑選喜歡的系列，抽取賞品，慢慢收集各款小物。",
+    "url": "https://ourfo.github.io/office-kuji/",
+    "tag": "休閒遊戲",
+    "image": "assets/32.webp"
+  },
+  {
     "id": 30,
     "category": "games",
     "title": "數綿羊",
