@@ -1,5 +1,14 @@
 [
   {
+    "id": 33,
+    "category": "games",
+    "title": "魔法踩地雷｜霜雪之境",
+    "description": "操控法師探索雪地棋盤，根據數字找出安全格。支援單人挑戰、雙人對戰與合作排雷。",
+    "url": "https://ourfo.github.io/frost-mage-minesweeper/",
+    "tag": "益智遊戲",
+    "image": "assets/33.jpg"
+  },
+  {
     "id": 32,
     "category": "games",
     "title": "上班一番賞",
