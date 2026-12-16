@@ -43,6 +43,7 @@ h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin: 0; letter-spa
 .details p { margin: 0 0 .35rem; line-height: 1.55; color: #465d60; }
 .open { margin-top: auto; display: inline-flex; padding: .5rem .7rem; background: var(--accent); color: white; border-radius: .5rem; text-decoration: none; font-weight: 650; font-size: .9rem; }
 .open:hover { background: #03463e; }
+.contact { margin-top: 2rem; color: #596a6b; font-size: .875rem; text-align: center; overflow-wrap: anywhere; }
 
 .viewing-project { height: 100vh; height: 100dvh; overflow: hidden; }
 .viewing-project .sidebar { min-height: 0; height: 100%; max-height: 100dvh; overflow-y: auto; }
