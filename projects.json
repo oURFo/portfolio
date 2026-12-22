@@ -1,5 +1,23 @@
 [
   {
+    "id": 35,
+    "category": "games",
+    "title": "已讀之後",
+    "description": "在群組與私訊中蒐集線索、找出證詞矛盾，解開 10 起台灣日常懸疑案件。",
+    "url": "https://ourfo.github.io/after-read/",
+    "tag": "推理解謎",
+    "image": "assets/35.jpg"
+  },
+  {
+    "id": 36,
+    "category": "games",
+    "title": "別回我！",
+    "description": "一則訊息發錯群組，場面會變多尷尬？20 集互動聊天喜劇，收錄 60 種插畫結局。",
+    "url": "https://ourfo.github.io/dont-reply/",
+    "tag": "互動喜劇",
+    "image": "assets/36.jpg"
+  },
+  {
     "id": 33,
     "category": "games",
     "title": "魔法踩地雷｜霜雪之境",
