@@ -1,5 +1,14 @@
 [
   {
+    "id": 38,
+    "category": "emt",
+    "title": "台灣 AED 即時步行查詢",
+    "description": "依所在位置查看附近 5 處可取用的 AED，並查閱步行資訊與設置地點說明。",
+    "url": "https://ourfo.github.io/taiwan-aed/",
+    "tag": "AED 地圖",
+    "image": "assets/38.jpg"
+  },
+  {
     "id": 37,
     "category": "games",
     "title": "超級推車合體計畫 3D",
